@@ -1,6 +1,6 @@
 cask "stly" do
-  version "0.1.95"
-  sha256 "a088ea303b0c9b65dae485edbba145d4f53e43445fd959a0b5100777961be789"
+  version "0.1.96"
+  sha256 "1824b5a52b12b08b599583c617df6150096e4ea9555c98ddb072b460891cb363"
 
   url "https://github.com/structly-io/stly/releases/download/stly-v#{version}/stly-darwin-arm64.tar.gz"
   name "stly"
